@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">Illustrated avatar: a developer in a purple hoodie behind a laptop with an AI chip, with a small robot companion</title>
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".4" r=".75">
+      <stop offset="0" stop-color="#2a1f63"/>
+      <stop offset=".55" stop-color="#151638"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2f86"/><stop offset="1" stop-color="#1e1a45"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d29a6c"/><stop offset="1" stop-color="#bf8558"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#5b3fd1"/>
+    </linearGradient>
+    <linearGradient id="bot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ddd6fe"/><stop offset="1" stop-color="#8b7cf0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".4"/>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#2a3040"/></pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#dots)" opacity=".55"/>
+  <circle cx="190" cy="170" r="150" fill="#8b5cf6" filter="url(#blur)" opacity=".45"/>
+  <circle cx="380" cy="400" r="120" fill="#2dd4bf" filter="url(#blur)" opacity=".2"/>
+  <circle cx="256" cy="256" r="230" fill="none" stroke="url(#ring)" stroke-width="6" opacity=".9"/>
+
+  <!-- floating code chips -->
+  <g font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="700">
+    <rect x="58" y="128" width="64" height="34" rx="10" fill="#161b22" stroke="#60a5fa" stroke-opacity=".8"/>
+    <text x="90" y="151" text-anchor="middle" fill="#93c5fd">&lt;/&gt;</text>
+    <rect x="62" y="300" width="56" height="30" rx="9" fill="#161b22" stroke="#2dd4bf" stroke-opacity=".8"/>
+    <text x="90" y="321" text-anchor="middle" fill="#5eead4">{ }</text>
+  </g>
+
+  <!-- robot companion -->
+  <g filter="url(#shadow)">
+    <line x1="404" y1="96" x2="404" y2="108" stroke="#c4b5fd" stroke-width="3"/>
+    <circle cx="404" cy="92" r="6" fill="#2dd4bf"/>
+    <rect x="374" y="108" width="60" height="48" rx="16" fill="url(#bot)"/>
+    <rect x="382" y="120" width="44" height="24" rx="10" fill="#0d1117"/>
+    <rect x="390" y="127" width="9" height="10" rx="4.5" fill="#2dd4bf"/>
+    <rect x="409" y="127" width="9" height="10" rx="4.5" fill="#2dd4bf"/>
+    <rect x="386" y="160" width="36" height="20" rx="8" fill="#7c6ce6"/>
+  </g>
+
+  <!-- body: hoodie -->
+  <path d="M86 512 C88 410 150 350 256 344 C362 350 424 410 426 512 Z" fill="url(#hoodie)"/>
+  <path d="M160 512 C166 440 186 400 214 380 L226 512 Z" fill="#000" opacity=".12"/>
+  <rect x="224" y="282" width="64" height="70" rx="18" fill="#b27648"/>
+  <path d="M186 346 C204 334 226 328 256 328 C286 328 308 334 326 346 C310 380 286 394 256 394 C226 394 202 380 186 346 Z" fill="#2c2566"/>
+  <path d="M206 346 C220 338 236 336 256 336 C276 336 292 338 306 346 C294 368 278 378 256 378 C234 378 218 368 206 346 Z" fill="#b27648"/>
+  <g stroke="#a78bfa" stroke-width="4" stroke-linecap="round">
+    <path d="M238 382 L234 432"/><path d="M274 382 L278 432"/>
+  </g>
+  <circle cx="234" cy="436" r="5" fill="#c4b5fd"/>
+  <circle cx="278" cy="436" r="5" fill="#c4b5fd"/>
+
+  <!-- head -->
+  <ellipse cx="184" cy="222" rx="14" ry="20" fill="#c08657"/>
+  <ellipse cx="328" cy="222" rx="14" ry="20" fill="#c08657"/>
+  <ellipse cx="256" cy="214" rx="72" ry="86" fill="url(#skin)"/>
+  <!-- short beard and moustache -->
+  <path d="M186 226 C188 288 218 306 256 306 C294 306 324 288 326 226 C318 262 300 280 256 282 C212 280 194 262 186 226 Z" fill="#1d1828"/>
+  <path d="M232 252 C242 244 250 246 256 250 C262 246 270 244 280 252 C270 258 262 256 256 254 C250 256 242 258 232 252 Z" fill="#1d1828"/>
+  <!-- hair -->
+  <path d="M182 210 C170 140 214 102 262 104 C314 106 346 142 332 210 C326 184 314 166 296 158 C272 170 232 170 204 160 C192 172 186 190 182 210 Z" fill="#1d1828"/>
+  <path d="M204 160 C220 128 262 118 300 132 C276 126 244 132 224 150 Z" fill="#3a3050"/>
+  <!-- brows, eyes, nose, smile -->
+  <g stroke="#1d1828" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M214 190 Q228 182 242 188"/><path d="M270 188 Q284 182 298 190"/>
+  </g>
+  <ellipse cx="229" cy="210" rx="6.5" ry="7.5" fill="#1d1828"/>
+  <ellipse cx="283" cy="210" rx="6.5" ry="7.5" fill="#1d1828"/>
+  <circle cx="231" cy="207.5" r="2" fill="#fff"/>
+  <circle cx="285" cy="207.5" r="2" fill="#fff"/>
+  <path d="M256 214 Q251 232 258 238" stroke="#a5704a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M240 266 Q256 276 272 266" stroke="#f5e6dc" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- laptop (lid facing viewer) -->
+  <rect x="166" y="404" width="180" height="118" rx="14" fill="#2a2558" stroke="#8b5cf6" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="222" y="430" width="68" height="68" rx="15" fill="#8b5cf6" filter="url(#glow)" opacity=".7"/>
+  <rect x="226" y="434" width="60" height="60" rx="13" fill="url(#chip)" stroke="#c4b5fd" stroke-width="1.5"/>
+  <text x="256" y="473" text-anchor="middle" font-family="'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif"
+        font-size="26" font-weight="800" fill="#fff">AI</text>
+</svg>
